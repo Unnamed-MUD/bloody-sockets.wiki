@@ -1,3 +1,3 @@
-# ideas for skills
+# what skills can we do in battle
 - sad
 - jiasfoj
