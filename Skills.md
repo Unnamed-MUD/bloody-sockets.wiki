@@ -1,6 +1,6 @@
 Henlo
 
-- physical
-- magic (main stat)
--- cool
-- luck
+* physical
+* magic (main stat)
+- cool
+* luck
