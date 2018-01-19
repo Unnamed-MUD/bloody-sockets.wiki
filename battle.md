@@ -1,5 +1,5 @@
-## Henlo wizzard, go cast a spelll DUMMY
-Battles will be turn based, with the player selecting a skill to use the active form of. hence `jumping @ 13.5%` becomes the verb `jump` which would do some cool jump confusing thing maybe?
+### Henlo wizzard, go cast a spelll DUMMY
+Battles will be turn based, with the player selecting a skill to use the active form of. so the skill `jumping @ 13.5%` becomes the verb `jump` which would do some cool jump confusing thing maybe?
 
 ```
 You are in BATTLE!
