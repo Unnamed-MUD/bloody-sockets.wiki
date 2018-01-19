@@ -29,9 +29,9 @@ slug boy misses
 
 ### Battle system ideas:
 - tactical, not spamming backstab command 100 times until you win
-  - each turn should be interesting enough, picking between one of a few applicable skills to use
-  - think pokemon or jrpg battles: do i heal, attack or do some status effect
+  - each turn should be interesting enough, picking between one of a few applicable skills
+  - think pokemon or jrpg battles: do i heal, attack or do some status effect?
 - run an initiative that's visible to the player
 - Max turn timer, if the player enters nothing for 10secs, they skip the turn
-  - (good idea for PVP!)
+  - (this is a good idea for PVP!)
 - select targets? maybe you can't select targets but it's against whoever is next in initiative?
