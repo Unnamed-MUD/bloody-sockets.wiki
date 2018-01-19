@@ -1,6 +1,7 @@
 Henlo
 
-* physical
-* magic (main stat)
-- cool
-* luck
+- physical
+  - jumping
+- magic
+  - elements?
+- luck
