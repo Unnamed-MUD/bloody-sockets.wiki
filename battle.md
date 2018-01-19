@@ -3,11 +3,27 @@ Battles will be turn based, with the player selecting a skill to use the active 
 
 Example battle prompt:
 ```
+Slug boy attacks you!
+slime guy joins the fight!
 You are in *~BATTLE~*!
+
 initiative: slug boy, YOU, slime guy
 type a SKILL name, SKIP your turn or FLEE:
-> oh god i am just a poor babby please dont hurt me
+> kick
+
+You kick slug boy square in the face, -5HP
+slime guy throws dust in your face, something cool happens?
+slug boy slaps you HARD, -10HP
+
+initiative: slug boy, YOU, slime guy
+type a SKILL name, SKIP your turn or FLEE:
+> luck
+
+The luck well has run dry
+slime guy tries to flee
+slug boy misses
 ```
+
 
 ***
 
